@@ -1,0 +1,36 @@
+.logo{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+.admin{
+    text-align: center;
+}
+.img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
+.imgd{
+    display: flex;
+
+}
+input{
+    width: 150px;
+    height: 30px;
+    border-radius: 10px;
+}
+button img{
+    width: 200px;
+    height: 120px;
+}
+
+button{
+    background-color: white;
+    border: none;
+    position: relative;
+    bottom: 80px;
+}
+.body{
+    display: flex;
+}
